@@ -1,0 +1,13 @@
+Build Modding Essentials
+
+Install BepInEx 5.4.23.6 for Windows x64 in Wish Upon A Llama. Open PowerShell in this folder and run:
+
+.\Build.ps1 -Game "C:\Program Files (x86)\Steam\steamapps\common\Wish Upon A Llama"
+
+The script uses the Windows .NET Framework C# compiler and references the assemblies in your game folder. Close the game and copy both files into your game folder as follows.
+
+Essentials.dll          BepInEx\plugins\ModdingEssentials\Essentials.dll
+Essentials.Startup.dll  BepInEx\patchers\Essentials.Startup.dll
+
+Start the game and look for Mods on the main menu. The patcher collects startup errors before the menu loads and preserves float and double precision when BepInEx saves settings.
+
