@@ -17,7 +17,6 @@ using System.Runtime.InteropServices;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-[assembly: AssemblyCompany("Sniccup")]
 [assembly: AssemblyVersion("1.0.0.0")]
 
 namespace Sniccup

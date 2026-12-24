@@ -6,7 +6,6 @@ using Mono.Cecil;
 using BepInEx.Configuration;
 using HarmonyLib;
 
-[assembly: AssemblyCompany("Sniccup")]
 [assembly: AssemblyVersion("1.0.0.0")]
 
 namespace Sniccup

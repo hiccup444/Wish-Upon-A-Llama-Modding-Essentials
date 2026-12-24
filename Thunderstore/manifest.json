@@ -1,0 +1,9 @@
+{
+    "name": "Modding_Essentials",
+    "version_number": "1.0.0",
+    "website_url": "https://www.nexusmods.com/wishuponallama/mods/1",
+    "description": "Change mod settings, rebind keys and check for startup errors from the main menu or pause menu.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+    ]
+}

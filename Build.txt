@@ -1,6 +1,6 @@
 Build Modding Essentials
 
-Install BepInEx 5.4.23.6 for Windows x64 in Wish Upon A Llama. Open PowerShell in this folder and run:
+Install BepInExPack 5.4.2305 for Thunderstore or BepInEx 5.4.23.6 for the full Nexus build. Open PowerShell in this folder and run:
 
 .\Build.ps1 -Game "C:\Program Files (x86)\Steam\steamapps\common\Wish Upon A Llama"
 
@@ -11,3 +11,4 @@ Essentials.Startup.dll  BepInEx\patchers\Essentials.Startup.dll
 
 Start the game and look for Mods on the main menu. The patcher collects startup errors before the menu loads and preserves float and double precision when BepInEx saves settings.
 
+To build the Thunderstore ZIP, run Package.ps1 instead of Build.ps1 with the same -Game path. The ZIP goes in bin.
